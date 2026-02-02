@@ -1,0 +1,126 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%; /* 1rem = 10px */
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(to top left, #753682 0%, #bf2e34 100%);
+}
+
+/* Main UI Container */
+main {
+  position: relative;
+  width: 100rem;
+  height: 60rem;
+  background-color: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(100px);
+  filter: drop-shadow(0 3rem 5rem rgba(0, 0, 0, 0.25));
+  border-radius: 9px;
+  display: flex;
+  overflow: hidden;
+}
+
+/* Player Layout */
+.player {
+  flex: 50%;
+  padding: 9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.5s;
+}
+
+.player--active {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.name {
+  font-size: 4rem;
+  text-transform: uppercase;
+  font-weight: 300;
+  margin-bottom: 1rem;
+}
+
+.score {
+  font-size: 8rem;
+  font-weight: 300;
+  color: #c73339;
+  margin-bottom: auto;
+}
+
+/* Red Current Boxes */
+.current {
+  background-color: #c73339;
+  border-radius: 9px;
+  color: #fff;
+  width: 65%;
+  padding: 2rem;
+  text-align: center;
+}
+
+.current-label {
+  text-transform: uppercase;
+  font-size: 1.7rem;
+  margin-bottom: 1rem;
+}
+
+.current-score {
+  font-size: 3.5rem;
+}
+
+/* Center Controls Positioning */
+.btn, .dice {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* The CSS Dice Face */
+.dice {
+  top: 16.5rem;
+  height: 10rem;
+  width: 10rem;
+  background-color: white;
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* The Red Dot on the Dice */
+.dot {
+  width: 2.2rem;
+  height: 2.2rem;
+  background-color: #c73339;
+  border-radius: 50%;
+}
+
+/* Buttons Styling */
+.btn {
+  background-color: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  padding: 0.7rem 2.8rem;
+  border-radius: 50rem;
+  border: none;
+  font-family: inherit;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
+}
+
+.btn--new { top: 4rem; }
+.btn--roll { top: 39.3rem; }
+.btn--hold { top: 46.1rem; }
